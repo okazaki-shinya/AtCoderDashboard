@@ -1,0 +1,31 @@
+# .NET / ASP.NET Core
+bin/
+obj/
+out/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# Local settings / secrets
+appsettings.Development.json
+appsettings.Local.json
+*.local.json
+
+# SQLite databases (local dev data)
+*.db
+*.db-shm
+*.db-wal
+
+# OS
+.DS_Store
+Thumbs.db
